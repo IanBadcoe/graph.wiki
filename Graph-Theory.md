@@ -56,7 +56,16 @@ On this graph:
 
 and
 
-    A ---> B ---> A ---> C
+    A ---> C ---> A ---> B
 
 are both valid OOPs.  Nothing is known about the order of visiting B and C, only that A must come first (and also between them.)
 
+#Properties of level graphs
+
+##Possibility
+
+##Triviality
+
+##Difficulty
+
+##Fun
