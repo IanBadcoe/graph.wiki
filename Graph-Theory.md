@@ -60,12 +60,12 @@ and
 
 are both valid OOPs.  Nothing is known about the order of visiting B and C, only that A must come first (and also between them.)
 
-#Properties of level graphs
+##Properties of level graphs
 
-##Possibility
+###Possibility
 
-##Triviality
+###Triviality
 
-##Difficulty
+###Difficulty
 
-##Fun
+###Fun
