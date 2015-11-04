@@ -7,6 +7,7 @@
 The point is to show that no doors are impossible (key behind them) or trivial (you can walk around them).
 
 The former is solved here.  The latter is more side-stepped as there are no loop generators in this set of templates, but I believe a more powerful way of specifying the graph rewrites might cover that.
+
 ---
 
 3rd November 2015 -- Experiment with "voids".  Nodes that do nothing except force holes in the layout.
