@@ -12,11 +12,11 @@ is the simplest possible level graph.
 
 "end" is the player's exit point.  This is the primary objective of the level.  Multiple exit points are easily extended from what is discussed here because they have similar properties to secondary objectives, which we will consider.
 
-"->" indicates a connection between the entry and exit points.  Note that the connection is not one way.  The arrow merely indicates which way is "forwards" (or "deeper" or "away from the entrance).  Note that idea here is not to indicate distance of any sort but merely a partial ordering to the sequence in which the player can visit the locations.  "->" is a "directed edge" on the graph
+"->" indicates a connection between the entry and exit points.  Note that the connection is not one way.  The arrow merely indicates which way is "forwards" (or "deeper" or "away from the entrance").  Note that idea here is not to indicate distance of any sort but merely a partial ordering to the sequence in which the player can visit the locations.  "->" is a "directed edge" on the graph
 
 ##Locations
 
-"start" and "end" and any other lower-case words or letter I put between arrows are "locations" or equivalently "nodes".  Note that I say nothing about the size of locations "the broom closet", "London" and "Parallel Universe 47" can all be single nodes.  All that matters is, however much action/travel/plot/content there is inside them, the design of the level permits only certain journeys between them.  I shall also use upper-case symbols to represent indeterminate contents of nodes, either just algebraic symbols for single locations (A, B, C) but also as place-holders where larger bits of graph can be subsequently be inserted (non-terminal symbols in our "level grammar", if you like.)
+"start" and "end" and any other lower-case words or letters I put between arrows are nodes in the graph that represent "locations" or "rooms".  Note that I say nothing about size of locations "the broom closet", "London" and "Parallel Universe 47" can all be single nodes.  All that matters is, however much action/travel/plot/content there is inside them, the design of the level permits only certain journeys between them.  I shall also use upper-case symbols to represent indeterminate contents of nodes, either just algebraic symbols for single locations (A, B, C) but also as place-holders where larger bits of graph can be subsequently be inserted (non-terminal symbols in our "level grammar", if you like.)
 
 ##Orders of Play
 
