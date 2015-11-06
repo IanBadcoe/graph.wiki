@@ -2,7 +2,7 @@
 
 ##Representation
 
-I shall be representing playable game levels as graphs.  Obviously this suits some sorts of levels better than others.  "Big open field" is a bad fit for a graph, but "selection of rooms linked by corridors is a good fit.
+I shall be representing playable game levels as graphs.  Obviously this suits some sorts of levels better than others.  "Big open field" is a bad fit for a graph, but "selection of rooms linked by corridors" is a good fit.
 
     start -> end
 
